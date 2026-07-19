@@ -8,6 +8,8 @@ depending on the host's ROCm installation.
 Built against the [`rocm` branch fork](https://github.com/Cardboard-box-a/TRELLIS.2_rocm)
 that ports TRELLIS.2's CUDA extensions to HIP.
 
+![A screenshot of the demo app showing an old stone building converted to 3D glb](/static/demo-app-screenshot.png)
+
 ## Quick start
 
 ```sh
